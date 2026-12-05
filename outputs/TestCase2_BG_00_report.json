@@ -1,0 +1,436 @@
+{
+  "case": "TestCase2/BG_00",
+  "alignment_applied": true,
+  "summary": {
+    "total_json_parts": 32,
+    "present": 6,
+    "absent": 2,
+    "occluded_in_cad": 24
+  },
+  "parts": [
+    {
+      "stencil_value": 1,
+      "name": "Side cover 2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 2,
+      "name": "Side cover-1",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.7958,
+      "area_pixels": 553084,
+      "bbox": [
+        1035,
+        613,
+        886,
+        703
+      ],
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": 0.7958
+    },
+    {
+      "stencil_value": 3,
+      "name": "Large_washer-2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 4,
+      "name": "Large_washer-3",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 5,
+      "name": "Large_washer-4",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 6,
+      "name": "Large_washer-5",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 7,
+      "name": "Large_washer-1",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 8,
+      "name": "Small_Washer_2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 9,
+      "name": "Small_Washer_1",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 10,
+      "name": "Nuts_M10_5",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 11,
+      "name": "Nuts_M10_4",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 12,
+      "name": "Nuts_M10_3",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 13,
+      "name": "Nuts_M10_2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 14,
+      "name": "Nuts_M10_1",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 15,
+      "name": "Bolts_M10_5",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "area_pixels": 4177,
+      "bbox": [
+        536,
+        1325,
+        37,
+        137
+      ],
+      "interior_range": 119.15,
+      "interior_grad_mean": 37.22,
+      "boundary_coverage": 0.8333
+    },
+    {
+      "stencil_value": 16,
+      "name": "Bolts_M10_4",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 17,
+      "name": "Bolts_M10_3",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 18,
+      "name": "Bolts_M10_2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 19,
+      "name": "Bolts_M10_1",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9673,
+      "area_pixels": 4776,
+      "bbox": [
+        498,
+        399,
+        41,
+        148
+      ],
+      "interior_range": 131.0,
+      "interior_grad_mean": 17.82,
+      "boundary_coverage": 0.8083
+    },
+    {
+      "stencil_value": 20,
+      "name": "Nuts_M8_6",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 21,
+      "name": "Nuts_M8_5",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 22,
+      "name": "Nuts_M8_4",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 23,
+      "name": "Nuts_M8_3",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 24,
+      "name": "Nuts_M8_2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 25,
+      "name": "Nuts_M8_1",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 26,
+      "name": "Bolts_M8_6",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 27,
+      "name": "Bolts_M8_5",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 28,
+      "name": "Bolts_M8_4",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "area_pixels": 12122,
+      "bbox": [
+        1075,
+        1162,
+        117,
+        136
+      ],
+      "interior_range": 99.95,
+      "interior_grad_mean": 33.78,
+      "boundary_coverage": 0.9803
+    },
+    {
+      "stencil_value": 29,
+      "name": "Bolts_M8_3",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "area_pixels": 11805,
+      "bbox": [
+        1754,
+        1163,
+        121,
+        132
+      ],
+      "interior_range": 75.0,
+      "interior_grad_mean": 27.57,
+      "boundary_coverage": 0.8533
+    },
+    {
+      "stencil_value": 30,
+      "name": "Bolts_M8_2",
+      "node_id": 0,
+      "status": "ABSENT",
+      "confidence": 0.1995,
+      "area_pixels": 12363,
+      "bbox": [
+        1070,
+        642,
+        121,
+        137
+      ],
+      "interior_range": 25.0,
+      "interior_grad_mean": 9.07,
+      "boundary_coverage": 0.4377
+    },
+    {
+      "stencil_value": 31,
+      "name": "Bolts_M8_1",
+      "node_id": 0,
+      "status": "ABSENT",
+      "confidence": 0.4095,
+      "area_pixels": 12541,
+      "bbox": [
+        1770,
+        654,
+        125,
+        134
+      ],
+      "interior_range": 53.0,
+      "interior_grad_mean": 15.25,
+      "boundary_coverage": 0.2918
+    },
+    {
+      "stencil_value": 32,
+      "name": "Box",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.6847,
+      "area_pixels": 1711945,
+      "bbox": [
+        529,
+        274,
+        1855,
+        1333
+      ],
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": 0.6847
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "case": "TestCase1/BG_00",
+  "alignment_applied": true,
+  "summary": {
+    "total_json_parts": 32,
+    "present": 14,
+    "absent": 0,
+    "occluded_in_cad": 18
+  },
+  "parts": [
+    {
+      "stencil_value": 1,
+      "name": "side_cover",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 2,
+      "name": "box",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9056,
+      "area_pixels": 2593158,
+      "bbox": [
+        1275,
+        199,
+        1771,
+        1915
+      ],
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": 0.9056
+    },
+    {
+      "stencil_value": 3,
+      "name": "slanted_plate",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 4,
+      "name": "small_washer_2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 5,
+      "name": "small_washer_1",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 6,
+      "name": "large_washer_5",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9482,
+      "area_pixels": 13478,
+      "bbox": [
+        1516,
+        1892,
+        227,
+        160
+      ],
+      "interior_range": 90.7,
+      "interior_grad_mean": 26.97,
+      "boundary_coverage": 0.6618
+    },
+    {
+      "stencil_value": 7,
+      "name": "large_washer_4",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9364,
+      "area_pixels": 24578,
+      "bbox": [
+        1419,
+        915,
+        276,
+        257
+      ],
+      "interior_range": 129.0,
+      "interior_grad_mean": 37.43,
+      "boundary_coverage": 0.6304
+    },
+    {
+      "stencil_value": 8,
+      "name": "large_washer_3",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.8956,
+      "area_pixels": 12190,
+      "bbox": [
+        2523,
+        1856,
+        223,
+        173
+      ],
+      "interior_range": 65.0,
+      "interior_grad_mean": 16.94,
+      "boundary_coverage": 0.6438
+    },
+    {
+      "stencil_value": 9,
+      "name": "large_washer_2",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.8931,
+      "area_pixels": 16589,
+      "bbox": [
+        2030,
+        1434,
+        244,
+        208
+      ],
+      "interior_range": 61.0,
+      "interior_grad_mean": 15.24,
+      "boundary_coverage": 0.8512
+    },
+    {
+      "stencil_value": 10,
+      "name": "large_washer_1",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9879,
+      "area_pixels": 22749,
+      "bbox": [
+        2637,
+        887,
+        270,
+        254
+      ],
+      "interior_range": 174.0,
+      "interior_grad_mean": 30.23,
+      "boundary_coverage": 0.7678
+    },
+    {
+      "stencil_value": 11,
+      "name": "M10_nuts_5",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 12,
+      "name": "M10_nuts_4",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 13,
+      "name": "M10_nuts_3",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 14,
+      "name": "M10_nuts_2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 15,
+      "name": "M10_nuts_1",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 16,
+      "name": "M8_nuts_3",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.8038,
+      "area_pixels": 6295,
+      "bbox": [
+        2561,
+        640,
+        71,
+        111
+      ],
+      "interior_range": 78.0,
+      "interior_grad_mean": 14.92,
+      "boundary_coverage": 0.4797
+    },
+    {
+      "stencil_value": 17,
+      "name": "M8_nuts_6",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 18,
+      "name": "M8_nuts_5",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 19,
+      "name": "M8_nuts_4",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 20,
+      "name": "M8_nuts_1",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 21,
+      "name": "M8_nuts_2",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9825,
+      "area_pixels": 19648,
+      "bbox": [
+        2558,
+        1888,
+        168,
+        159
+      ],
+      "interior_range": 71.0,
+      "interior_grad_mean": 22.64,
+      "boundary_coverage": 0.7533
+    },
+    {
+      "stencil_value": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "area_pixels": 24066,
+      "bbox": [
+        2068,
+        1472,
+        176,
+        181
+      ],
+      "interior_range": 96.0,
+      "interior_grad_mean": 31.53,
+      "boundary_coverage": 0.8642
+    },
+    {
+      "stencil_value": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "area_pixels": 29765,
+      "bbox": [
+        2676,
+        939,
+        212,
+        193
+      ],
+      "interior_range": 88.0,
+      "interior_grad_mean": 20.77,
+      "boundary_coverage": 0.805
+    },
+    {
+      "stencil_value": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9289,
+      "area_pixels": 30561,
+      "bbox": [
+        1462,
+        958,
+        187,
+        213
+      ],
+      "interior_range": 80.0,
+      "interior_grad_mean": 26.7,
+      "boundary_coverage": 0.6104
+    },
+    {
+      "stencil_value": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "area_pixels": 19505,
+      "bbox": [
+        1552,
+        1926,
+        154,
+        160
+      ],
+      "interior_range": 67.0,
+      "interior_grad_mean": 24.05,
+      "boundary_coverage": 0.918
+    },
+    {
+      "stencil_value": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.6167,
+      "area_pixels": 3024,
+      "bbox": [
+        1264,
+        882,
+        34,
+        131
+      ],
+      "interior_range": 40.0,
+      "interior_grad_mean": 13.32,
+      "boundary_coverage": 0.7201
+    },
+    {
+      "stencil_value": 28,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "node_id": 0,
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 0.0,
+      "area_pixels": 0,
+      "bbox": null,
+      "interior_range": null,
+      "interior_grad_mean": null,
+      "boundary_coverage": null
+    },
+    {
+      "stencil_value": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9281,
+      "area_pixels": 5400,
+      "bbox": [
+        2482,
+        666,
+        95,
+        63
+      ],
+      "interior_range": 84.0,
+      "interior_grad_mean": 28.63,
+      "boundary_coverage": 0.6084
+    }
+  ]
+}
