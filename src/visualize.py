@@ -199,7 +199,7 @@ def _build_summary_sidebar(
         y += 22
     else:
         for r in absent:
-            line = f"[{r.stencil_value:2d}] {_shorten_name(r.name, 26):<26} score={r.confidence:.2f}"
+            line = f"[{r.stencil_value:2d}] {_shorten_name(r.name, 26):<26} score={r.confidence:.2f}{' ?' if getattr(r, 'low_confidence', False) else ''}"
             cv2.putText(sidebar, line, (24, y), font, 0.44, (130, 140, 255), 1, cv2.LINE_AA)
             y += 21
 
@@ -214,7 +214,7 @@ def _build_summary_sidebar(
         if y > height - 30:
             cv2.putText(sidebar, "... (see JSON report for full list)", (24, y), font, 0.42, TEXT_MUTED, 1, cv2.LINE_AA)
             break
-        line = f"[{r.stencil_value:2d}] {_shorten_name(r.name, 26):<26} score={r.confidence:.2f}"
+        line = f"[{r.stencil_value:2d}] {_shorten_name(r.name, 26):<26} score={r.confidence:.2f}{' ?' if getattr(r, 'low_confidence', False) else ''}"
         cv2.putText(sidebar, line, (24, y), font, 0.44, TEXT_WHITE, 1, cv2.LINE_AA)
         y += 21
 

@@ -18,14 +18,15 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 2,
       "name": "box",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.9056,
+      "confidence": 0.8973,
       "area_pixels": 2593158,
       "bbox": [
         1275,
@@ -35,7 +36,8 @@
       ],
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": 0.9056
+      "boundary_coverage": 0.8973,
+      "low_confidence": false
     },
     {
       "stencil_value": 3,
@@ -47,7 +49,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 4,
@@ -59,7 +62,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 5,
@@ -71,14 +75,15 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 6,
       "name": "large_washer_5",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.9482,
+      "confidence": 0.9404,
       "area_pixels": 13478,
       "bbox": [
         1516,
@@ -86,16 +91,17 @@
         227,
         160
       ],
-      "interior_range": 90.7,
-      "interior_grad_mean": 26.97,
-      "boundary_coverage": 0.6618
+      "interior_range": 86.04,
+      "interior_grad_mean": 21.96,
+      "boundary_coverage": 0.6411,
+      "low_confidence": false
     },
     {
       "stencil_value": 7,
       "name": "large_washer_4",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.9364,
+      "confidence": 0.9211,
       "area_pixels": 24578,
       "bbox": [
         1419,
@@ -103,16 +109,17 @@
         276,
         257
       ],
-      "interior_range": 129.0,
-      "interior_grad_mean": 37.43,
-      "boundary_coverage": 0.6304
+      "interior_range": 122.64,
+      "interior_grad_mean": 31.02,
+      "boundary_coverage": 0.5895,
+      "low_confidence": false
     },
     {
       "stencil_value": 8,
       "name": "large_washer_3",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.8956,
+      "confidence": 0.8584,
       "area_pixels": 12190,
       "bbox": [
         2523,
@@ -120,16 +127,17 @@
         223,
         173
       ],
-      "interior_range": 65.0,
-      "interior_grad_mean": 16.94,
-      "boundary_coverage": 0.6438
+      "interior_range": 64.29,
+      "interior_grad_mean": 15.47,
+      "boundary_coverage": 0.6206,
+      "low_confidence": false
     },
     {
       "stencil_value": 9,
       "name": "large_washer_2",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.8931,
+      "confidence": 0.8596,
       "area_pixels": 16589,
       "bbox": [
         2030,
@@ -137,16 +145,17 @@
         244,
         208
       ],
-      "interior_range": 61.0,
-      "interior_grad_mean": 15.24,
-      "boundary_coverage": 0.8512
+      "interior_range": 60.33,
+      "interior_grad_mean": 13.41,
+      "boundary_coverage": 0.8165,
+      "low_confidence": false
     },
     {
       "stencil_value": 10,
       "name": "large_washer_1",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.9879,
+      "confidence": 0.9785,
       "area_pixels": 22749,
       "bbox": [
         2637,
@@ -154,9 +163,10 @@
         270,
         254
       ],
-      "interior_range": 174.0,
-      "interior_grad_mean": 30.23,
-      "boundary_coverage": 0.7678
+      "interior_range": 172.34,
+      "interior_grad_mean": 27.34,
+      "boundary_coverage": 0.7428,
+      "low_confidence": false
     },
     {
       "stencil_value": 11,
@@ -168,7 +178,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 12,
@@ -180,7 +191,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 13,
@@ -192,7 +204,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 14,
@@ -204,7 +217,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 15,
@@ -216,14 +230,15 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 16,
       "name": "M8_nuts_3",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.8038,
+      "confidence": 0.7587,
       "area_pixels": 6295,
       "bbox": [
         2561,
@@ -231,9 +246,10 @@
         71,
         111
       ],
-      "interior_range": 78.0,
-      "interior_grad_mean": 14.92,
-      "boundary_coverage": 0.4797
+      "interior_range": 76.15,
+      "interior_grad_mean": 12.49,
+      "boundary_coverage": 0.4569,
+      "low_confidence": false
     },
     {
       "stencil_value": 17,
@@ -245,7 +261,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 18,
@@ -257,7 +274,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 19,
@@ -269,7 +287,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 20,
@@ -281,7 +300,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 21,
@@ -293,14 +313,15 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 22,
       "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.9825,
+      "confidence": 0.9418,
       "area_pixels": 19648,
       "bbox": [
         2558,
@@ -308,9 +329,10 @@
         168,
         159
       ],
-      "interior_range": 71.0,
-      "interior_grad_mean": 22.64,
-      "boundary_coverage": 0.7533
+      "interior_range": 69.23,
+      "interior_grad_mean": 17.7,
+      "boundary_coverage": 0.7369,
+      "low_confidence": false
     },
     {
       "stencil_value": 23,
@@ -325,16 +347,17 @@
         176,
         181
       ],
-      "interior_range": 96.0,
-      "interior_grad_mean": 31.53,
-      "boundary_coverage": 0.8642
+      "interior_range": 90.0,
+      "interior_grad_mean": 25.67,
+      "boundary_coverage": 0.8187,
+      "low_confidence": false
     },
     {
       "stencil_value": 24,
       "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 1.0,
+      "confidence": 0.9592,
       "area_pixels": 29765,
       "bbox": [
         2676,
@@ -342,16 +365,17 @@
         212,
         193
       ],
-      "interior_range": 88.0,
-      "interior_grad_mean": 20.77,
-      "boundary_coverage": 0.805
+      "interior_range": 86.04,
+      "interior_grad_mean": 17.43,
+      "boundary_coverage": 0.794,
+      "low_confidence": false
     },
     {
       "stencil_value": 25,
       "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.9289,
+      "confidence": 0.9219,
       "area_pixels": 30561,
       "bbox": [
         1462,
@@ -359,16 +383,17 @@
         187,
         213
       ],
-      "interior_range": 80.0,
-      "interior_grad_mean": 26.7,
-      "boundary_coverage": 0.6104
+      "interior_range": 73.19,
+      "interior_grad_mean": 22.13,
+      "boundary_coverage": 0.5917,
+      "low_confidence": false
     },
     {
       "stencil_value": 26,
       "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 1.0,
+      "confidence": 0.9683,
       "area_pixels": 19505,
       "bbox": [
         1552,
@@ -376,16 +401,17 @@
         154,
         160
       ],
-      "interior_range": 67.0,
-      "interior_grad_mean": 24.05,
-      "boundary_coverage": 0.918
+      "interior_range": 62.31,
+      "interior_grad_mean": 19.48,
+      "boundary_coverage": 0.8846,
+      "low_confidence": false
     },
     {
       "stencil_value": 27,
       "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.6167,
+      "confidence": 0.5988,
       "area_pixels": 3024,
       "bbox": [
         1264,
@@ -393,9 +419,10 @@
         34,
         131
       ],
-      "interior_range": 40.0,
-      "interior_grad_mean": 13.32,
-      "boundary_coverage": 0.7201
+      "interior_range": 39.56,
+      "interior_grad_mean": 12.73,
+      "boundary_coverage": 0.7223,
+      "low_confidence": true
     },
     {
       "stencil_value": 28,
@@ -407,7 +434,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 29,
@@ -419,7 +447,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 30,
@@ -431,7 +460,8 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 31,
@@ -443,14 +473,15 @@
       "bbox": null,
       "interior_range": null,
       "interior_grad_mean": null,
-      "boundary_coverage": null
+      "boundary_coverage": null,
+      "low_confidence": false
     },
     {
       "stencil_value": 32,
       "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
       "node_id": 0,
       "status": "PRESENT",
-      "confidence": 0.9281,
+      "confidence": 0.9163,
       "area_pixels": 5400,
       "bbox": [
         2482,
@@ -458,9 +489,10 @@
         95,
         63
       ],
-      "interior_range": 84.0,
-      "interior_grad_mean": 28.63,
-      "boundary_coverage": 0.6084
+      "interior_range": 81.1,
+      "interior_grad_mean": 26.07,
+      "boundary_coverage": 0.5769,
+      "low_confidence": false
     }
   ]
 }

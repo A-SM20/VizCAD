@@ -239,8 +239,8 @@ def build_pdf() -> Path:
     story.append(
         Paragraph(
             "<b>Repository Layout:</b> <code>main.py</code> (CLI) | <code>src/loader.py</code> (JSON + Red-channel mask + AA filtering) | "
-            "<code>src/align.py</code> (gradient ECC alignment) | <code>src/detector.py</code> (multi-cue scorer) | "
-            "<code>src/visualize.py</code> (2x2 green/red comparison board + JSON) | <code>tests/test_pipeline.py</code> (12 unit, CLI &amp; E2E tests).",
+            "<code>src/align.py</code> (gradient ECC alignment) | <code>src/detector.py</code> (exposure-normalized, denoised scorer) | "
+            "<code>src/visualize.py</code> (2x2 green/red comparison board + JSON) | <code>tests/test_pipeline.py</code> (16 unit, CLI, E2E &amp; robustness tests).",
             body,
         )
     )
@@ -249,10 +249,10 @@ def build_pdf() -> Path:
         Paragraph(
             "- <b>Red-Channel Stencil &amp; Anti-Aliasing Cleanup:</b> <code>Mask_00_00.bmp</code> stores integer stencil IDs in the Red channel; "
             "1-px blended boundary artifacts vanish under 3x3 morphological erosion, isolating the 14 (TestCase1) and 8 (TestCase2) genuinely visible CAD parts.<br/>"
-            "- <b>Illumination-Invariant Scoring:</b> Fasteners are evaluated via eroded interior intensity spread (p95 - p5), eroded Sobel gradient mean, "
-            "and boundary edge coverage, cleanly separating flat painted patches, scribbled removals (TestImage3), and empty bolt holes (TestCase2).<br/>"
-            "- <b>Automated Verification:</b> <code>python -m unittest discover -s tests -v</code> passed <b>12/12 tests</b> covering loader error paths, "
-            "affine sanity bounds, single-image CLI execution, and all 5 real test images.",
+            "- <b>Exposure Normalization &amp; Denoising:</b> Normalizes foreground median intensity to 90.0 and applies a 5x5 median filter before texture/edge extraction, "
+            "eliminating all 15 photometric decision flips across darker/brighter/blur/JPEG-Q40/noise tests and flagging borderline scores with <code>?</code>.<br/>"
+            "- <b>Automated Verification:</b> <code>python -m unittest discover -s tests -v</code> passed <b>16/16 tests</b> covering loader error paths, "
+            "affine sanity bounds, single-image CLI execution, photometric robustness, and all 5 real test images.",
             body,
         )
     )

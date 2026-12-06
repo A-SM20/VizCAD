@@ -4,3 +4,6 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 Thumbs.db
+VizCAD_review/
+VizCAD_review.zip
+

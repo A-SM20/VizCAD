@@ -237,5 +237,55 @@ class TestCADPartInspectionE2E(unittest.TestCase):
             self.assertEqual(report["summary"]["total_json_parts"], 32)
 
 
+def _jpeg_roundtrip(img: np.ndarray, quality: int) -> np.ndarray:
+    ok, buf = cv2.imencode(".jpg", img, [cv2.IMWRITE_JPEG_QUALITY, quality])
+    assert ok
+    return cv2.imdecode(buf, cv2.IMREAD_COLOR)
+
+
+PHOTOMETRIC_PERTURBATIONS = {
+    "darker_x0.7": lambda im: np.clip(im.astype(np.float32) * 0.7, 0, 255).astype(np.uint8),
+    "brighter_x1.3": lambda im: np.clip(im.astype(np.float32) * 1.3, 0, 255).astype(np.uint8),
+    "blur_7px": lambda im: cv2.GaussianBlur(im, (7, 7), 0),
+    "jpeg_q40": lambda im: _jpeg_roundtrip(im, 40),
+    "noise_sigma8": lambda im: np.clip(
+        im + np.random.default_rng(0).normal(0, 8, im.shape), 0, 255
+    ).astype(np.uint8),
+}
+
+
+class TestRobustness(unittest.TestCase):
+    """Decisions must not change under realistic exposure, focus, compression and noise changes."""
+
+    def _absent_set(self, parts, real_bgr):
+        return {r.stencil_value for r in detect_parts(parts, real_bgr) if r.status == "ABSENT"}
+
+    def _check_case(self, tc_name: str, real_filename: str, expected_absent: set):
+        tc_dir = DATA_ROOT / tc_name
+        case = load_case(tc_dir / "FG_00.png", tc_dir / real_filename, tc_dir / "Mask_00_00.bmp", tc_dir / "0000.json")
+        parts = align_cad_to_real(case).aligned_parts
+        for name, perturb in PHOTOMETRIC_PERTURBATIONS.items():
+            with self.subTest(case=f"{tc_name}/{real_filename}", perturbation=name):
+                self.assertEqual(self._absent_set(parts, perturb(case.real_bgr)), expected_absent)
+
+    def test_tc1_missing_nut_stable_under_perturbations(self):
+        self._check_case("TestCase1", "BG_00_TestImage3.png", {25})
+
+    def test_tc1_all_present_stable_under_perturbations(self):
+        self._check_case("TestCase1", "BG_00.png", set())
+
+    def test_tc2_missing_bolts_stable_under_perturbations(self):
+        self._check_case("TestCase2", "BG_00.png", {30, 31})
+
+    def test_synthetically_removed_washer_is_detected(self):
+        tc_dir = DATA_ROOT / "TestCase1"
+        case = load_case(tc_dir / "FG_00.png", tc_dir / "BG_00.png", tc_dir / "Mask_00_00.bmp", tc_dir / "0000.json")
+        parts = align_cad_to_real(case).aligned_parts
+        washer = next(p for p in parts if p.stencil_value == 6)
+        hole = cv2.dilate(washer.mask.astype(np.uint8) * 255, np.ones((15, 15), np.uint8))
+        edited = cv2.inpaint(case.real_bgr, hole, 9, cv2.INPAINT_TELEA)
+        self.assertIn(6, self._absent_set(parts, edited))
+
+
 if __name__ == "__main__":
     unittest.main()
